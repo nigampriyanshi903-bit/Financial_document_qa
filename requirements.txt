@@ -1,0 +1,15 @@
+
+pydantic==2.5.3
+numpy==1.26.2
+pandas==2.1.4
+pytesseract==0.3.10  # OCR (Optical Character Recognition) 
+pdfminer.six==20221105 
+tqdm==4.66.1 
+faiss-cpu==1.7.4 
+
+sentence-transformers==2.2.2
+
+google-genai==0.2.1
+
+python-dotenv
+gradio
